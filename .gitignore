@@ -1,0 +1,13 @@
+# Node
+node_modules/
+backend/package-lock.json
+frontend/node_modules/
+frontend/package-lock.json
+
+# Python
+qr-service/.venv/
+*.pyc
+__pycache__/
+
+# VS Code
+.vscode/
