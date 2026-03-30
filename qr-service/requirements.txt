@@ -1,0 +1,6 @@
+from fastapi.responses import streamingResponse
+import qrcode
+from io import BytesIO
+
+app = FastAPI()
+@app.get("/generate
